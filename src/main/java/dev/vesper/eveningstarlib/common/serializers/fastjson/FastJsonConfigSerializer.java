@@ -1,4 +1,4 @@
-package dev.vesper.eveningstarlib.common.serializers.fastjson.JSON;
+package dev.vesper.eveningstarlib.common.serializers.fastjson;
 
 import com.alibaba.fastjson2.*;
 import com.alibaba.fastjson2.reader.ObjectReader;

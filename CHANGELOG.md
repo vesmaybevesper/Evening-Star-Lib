@@ -1,2 +1,6 @@
-- Add support for 26.3
-- Optimization pass on the FASTJSON2 Config Serializer
+- Update for 26.4
+- Rename almost all submodules
+  - `Utils` -> `Polaris`
+    - `dev.vesper.eveningstarlib.common.polaris`
+  - `Events` -> `Supernova`
+    - `dev.vesper.eveningstarlib.platform.fabric.supernova`

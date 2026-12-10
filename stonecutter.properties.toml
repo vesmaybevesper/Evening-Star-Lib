@@ -1,4 +1,4 @@
-loomx.loom_version="1.17-SNAPSHOT"
+loomx.loom_version="1.19-SNAPSHOT"
 
 mod.id = "eveningstarlib"
 mod.name = "Evening Star Lib"
@@ -20,10 +20,9 @@ mod.environment = "both"
 [[mod.pom.developers]]
 id = "vesmaybevesper"
 name = "VesMaybeVesper"
-url = "https://github.com/ghost"
 
 [fabric]
-deps.fabric-loader = "0.19.3"
+deps.fabric-loader = "0.20.1"
 
 [fabric."1.20.1"]
 deps.minecraft = "1.20.1"
@@ -61,6 +60,13 @@ deps.minecraft = "26.3"
 deps.fabric-api = "0.161.0+26.3"
 deps.iris= "1.11.6+26.3-fabric"
 deps.yacl = "3.9.6+26.3-fabric"
+
+[fabric."26.4"]
+deps.minecraft = "26.4"
+deps.fabric-api = "0.169.3+26.4"
+deps.iris= "1.12.4+26.4-fabric"
+deps.yacl = "3.9.12+26.4-fabric"
+publish.additionalVersions = []
 
 [forge]
 
@@ -101,3 +107,10 @@ deps.minecraft = "26.3"
 deps.neoforge = "26.3.0.8-beta"
 deps.iris= "1.11.4+26.2-neoforge"
 deps.yacl = "3.9.6+26.2-neoforge"
+
+[neoforge."26.4"]
+deps.minecraft = "26.4"
+deps.neoforge = "26.4.0.9-beta"
+deps.iris= "1.12.3+26.3-neoforge"
+deps.yacl = "3.9.12+26.4-neoforge"
+publish.additionalVersions = []
