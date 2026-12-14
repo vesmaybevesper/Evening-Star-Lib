@@ -1,6 +1,1 @@
-- Update for 26.4
-- Rename almost all submodules
-  - `Utils` -> `Polaris`
-    - `dev.vesper.eveningstarlib.common.polaris`
-  - `Events` -> `Supernova`
-    - `dev.vesper.eveningstarlib.platform.fabric.supernova`
+- Fixed an incorrect mixin @Local index on 26.4
