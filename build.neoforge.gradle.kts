@@ -68,8 +68,8 @@ dependencies {
 	// jarJar(libs.moulberry.mixinconstraints)
 	compileOnly("maven.modrinth:iris:${property("deps.iris")}")
 	compileOnly("maven.modrinth:yacl:${property("deps.yacl")}")
-	api("com.alibaba.fastjson2:fastjson2:2.0.65")
-	jarJar("com.alibaba.fastjson2:fastjson2:2.0.65")
+	api("com.alibaba.fastjson2:fastjson2:2.0.66")
+	jarJar("com.alibaba.fastjson2:fastjson2:2.0.66")
 }
 
 tasks.named("createMinecraftArtifacts") {
