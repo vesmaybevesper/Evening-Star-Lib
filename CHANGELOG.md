@@ -1,1 +1,1 @@
-- Fixed an incorrect mixin @Local index on 26.4
+- Update FastJson2 to 2.0.66
